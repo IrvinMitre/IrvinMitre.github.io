@@ -1,13 +1,17 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 
 <head>
   <meta charset="utf-8">
-  <link rel="icon" href="./assets/images/1311.png" />
-  <title>Irvin Mitre</title>
-  <meta name="description" content="Portafolio de Irvin Mitre: Senior Full-Stack Engineer y Technical Lead con más de 7 años construyendo productos web, móviles y backend.">
   <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Irvin Mitre · Senior Full-Stack Engineer</title>
+  <meta name="description" content="Irvin Mitre: Senior Full-Stack Engineer and Technical Lead with 7+ years building web, mobile and backend products.">
+  <link rel="icon" href="./assets/images/1311.png" />
+  <script>document.documentElement.classList.add('js');</script>
 
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./css/layout.css">
   <link rel="stylesheet" href="./css/typography.css">
   <link rel="stylesheet" href="./css/utilities.css">
@@ -16,260 +20,301 @@
 </head>
 
 <body>
+  <nav class="navbar">
+    <a class="nav-title-link" href="#">Irvin Mitre</a>
+    <div class="nav-links">
+      <a href="#experience-section">Experience</a>
+      <a href="#my-work-section">Projects</a>
+      <a href="#skills-section">Skills</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <a class="button" href="mailto:mitre_ismm@outlook.com">
+      <span class="button-text">Contact me</span>
+    </a>
+  </nav>
 
-  <div id="main-content">
+  <main id="main-content">
 
-    <!-- Header -->
-    <div id="portfolio-header">
-      <div id="portfolio-header-image-container">
-        <img src="./assets/images/1311.png" class="portfolio-header-image" alt="Foto de Irvin Mitre">
+    <!-- Hero -->
+    <section id="portfolio-header" aria-label="Introduction">
+      <div id="portfolio-header-image-container" class="hero-in" style="--i:0">
+        <img src="./assets/images/1311.png" class="portfolio-header-image" alt="Pixel-art portrait of Irvin Mitre">
       </div>
       <div id="portfolio-header-text-container">
         <div class="header-text">
-          <h1 class="main-title">Hola, soy Irvin Mitre</h1>
-          <p class="subheader-text">Senior Full-Stack Engineer · Technical Lead</p>
-          <p class="body-text">
-            Soy ingeniero de software con sede en la Ciudad de México, originario de Izúcar de Matamoros, Puebla.
-            Tengo más de 7 años construyendo productos web, móviles y backend con TypeScript (React, Next.js, Node.js,
-            NestJS) y Flutter sobre AWS y GCP.
+          <p class="eyebrow hero-in" style="--i:1">Senior Full-Stack Engineer · Technical Lead</p>
+          <h1 class="main-title hero-in" style="--i:2">Hi, I'm <span class="gradient-text">Irvin Mitre</span></h1>
+          <p class="body-text hero-in" style="--i:3">
+            Software engineer based in Mexico City, originally from Izúcar de Matamoros, Puebla. I've spent 7+ years
+            building web, mobile and backend products with TypeScript (React, Next.js, Node.js, NestJS) and Flutter on
+            AWS and GCP.
           </p>
-          <p class="body-text">
-            He sido promovido a roles de liderazgo en tres empresas; el más reciente, liderando a cinco ingenieros.
-            He construido apps offline-first y sistemas de pago desde cero, y subí la tasa de éxito de un checkout con
-            Stripe de ~35% a 96%.
+          <p class="body-text hero-in" style="--i:4">
+            I've been promoted into lead roles at three companies, most recently leading five engineers. I've built
+            offline-first apps and payment systems from scratch.
           </p>
         </div>
-        <a class="button" id="my-work-link" href="#my-work-section">
-          <span class="button-text">Ver mis proyectos</span>
-          <img src="./assets/icons/arrow-right.svg" class="right-arrow-icon" alt="Ver más">
-        </a>
+        <div class="stats hero-in" style="--i:5">
+          <div class="stat"><strong data-count="7" data-suffix="+">7+</strong><span>years shipping</span></div>
+          <div class="stat"><strong data-count="5">5</strong><span>engineers led</span></div>
+          <div class="stat"><strong data-count="96" data-suffix="%">96%</strong><span>Stripe success</span></div>
+        </div>
+        <div class="hero-actions hero-in" style="--i:6">
+          <a class="button primary" href="#my-work-section">
+            <span class="button-text">See my work</span>
+            <img src="./assets/icons/arrow-right.svg" class="right-arrow-icon" alt="">
+          </a>
+          <a class="button" href="https://www.linkedin.com/in/irvin-santiago-mitre" target="_blank" rel="noopener">
+            <span class="button-text">LinkedIn</span>
+          </a>
+        </div>
       </div>
-    </div>
+    </section>
 
-    <!-- Skills Section -->
-    <div class="skills-section">
-      <h2>Habilidades</h2>
+    <!-- Experience -->
+    <section id="experience-section">
+      <div class="section-header reveal">
+        <p class="eyebrow">Career</p>
+        <h2 class="section-title">Experience</h2>
+      </div>
+      <ul class="timeline">
+        <li class="timeline-item reveal" style="--i:0">
+          <h3 class="subheader-text">Kigo <span class="body-text">· Technical Lead / Senior Full-Stack Engineer</span></h3>
+          <p class="role-meta">Sep 2025 – Sep 2026</p>
+          <p class="body-text">Led five engineers; offline-first Flutter apps, Supabase, PHP-to-Go migration and AI-assisted development.</p>
+        </li>
+        <li class="timeline-item reveal" style="--i:1">
+          <h3 class="subheader-text">Biiu <span class="body-text">· Frontend Tech Lead (promoted from Full-Stack Engineer)</span></h3>
+          <p class="role-meta">Oct 2024 – Aug 2025</p>
+          <p class="body-text">Frontend architecture, shared component library, Stripe Elements and AWS Cognito.</p>
+        </li>
+        <li class="timeline-item reveal" style="--i:2">
+          <h3 class="subheader-text">Prixz <span class="body-text">· Team Lead (promoted from Backend Developer)</span></h3>
+          <p class="role-meta">Dec 2023 – Oct 2024</p>
+          <p class="body-text">Three products (Node.js monolith, microservice and Flutter app) and three payment gateways.</p>
+        </li>
+        <li class="timeline-item reveal" style="--i:3">
+          <h3 class="subheader-text">Easyports <span class="body-text">· Full-Stack Engineer</span></h3>
+          <p class="role-meta">Jul 2021 – Dec 2023</p>
+          <p class="body-text">CRM built from scratch for maritime shipping with React, NestJS and PostgreSQL.</p>
+        </li>
+        <li class="timeline-item reveal" style="--i:4">
+          <h3 class="subheader-text">Guros <span class="body-text">· Full-Stack Engineer</span></h3>
+          <p class="role-meta">Apr 2020 – Jul 2021</p>
+          <p class="body-text">Raised Stripe transaction success from ~35% to 96%.</p>
+        </li>
+        <li class="timeline-item reveal" style="--i:5">
+          <h3 class="subheader-text">Hexbird <span class="body-text">· Full-Stack Developer</span></h3>
+          <p class="role-meta">Dec 2018 – Apr 2020</p>
+          <p class="body-text">Custom software for small businesses: a React CRM, an Ionic parking app, online stores and a government landing page; PHP and MySQL performance work.</p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Projects -->
+    <section id="my-work-section">
+      <div class="section-header reveal">
+        <p class="eyebrow">Selected work</p>
+        <h2 class="section-title">Featured projects</h2>
+      </div>
+      <div class="projects-container">
+        <article class="project-card reveal" style="--i:0">
+          <div class="project-media"><div class="project-image logo-tile kigo" role="img" aria-label="Kigo">KIGO</div></div>
+          <div class="project-card-text-container">
+            <span class="role-chip">Technical Lead</span>
+            <h3 class="subheader-text project-title">Kigo</h3>
+            <p class="body-text project-card-text">Event platform: offline-first Flutter apps for access control and ticket validation, plus React/Next.js dashboards for ticket sales and check-in.</p>
+          </div>
+          <a class="button" href="./works/kigo.html">
+            <span class="button-text">Read more</span>
+            <img src="./assets/icons/arrow-right.svg" class="right-arrow-icon" alt="">
+          </a>
+        </article>
+        <article class="project-card reveal" style="--i:1">
+          <div class="project-media"><div class="project-image logo-tile biiu" role="img" aria-label="Biiu">BIIU</div></div>
+          <div class="project-card-text-container">
+            <span class="role-chip">Frontend Tech Lead</span>
+            <h3 class="subheader-text project-title">Biiu</h3>
+            <p class="body-text project-card-text">Frontend architecture with React, Next.js and GraphQL, a shared component library and a Stripe Elements checkout.</p>
+          </div>
+          <a class="button" href="./works/biiu.html">
+            <span class="button-text">Read more</span>
+            <img src="./assets/icons/arrow-right.svg" class="right-arrow-icon" alt="">
+          </a>
+        </article>
+        <article class="project-card reveal" style="--i:2">
+          <div class="project-media"><img src="./assets/images/prixz.webp" class="project-image" alt="Prixz logo" loading="lazy"></div>
+          <div class="project-card-text-container">
+            <span class="role-chip">Team Lead</span>
+            <h3 class="subheader-text project-title">Prixz</h3>
+            <p class="body-text project-card-text">Mexican online pharmacy with home delivery. Node.js monolith, a microservice and a Flutter app, with three payment gateways.</p>
+          </div>
+          <a class="button" href="./works/prixz.html">
+            <span class="button-text">Read more</span>
+            <img src="./assets/icons/arrow-right.svg" class="right-arrow-icon" alt="">
+          </a>
+        </article>
+        <article class="project-card reveal" style="--i:0">
+          <div class="project-media"><img src="./assets/images/easyports-logo.jpg" class="project-image" alt="Easyports logo" loading="lazy"></div>
+          <div class="project-card-text-container">
+            <span class="role-chip">Full-Stack Engineer</span>
+            <h3 class="subheader-text project-title">Easyports</h3>
+            <p class="body-text project-card-text">CRM built from scratch for the maritime shipping industry, with React, NestJS and PostgreSQL.</p>
+          </div>
+          <a class="button" href="./works/easyports.html">
+            <span class="button-text">Read more</span>
+            <img src="./assets/icons/arrow-right.svg" class="right-arrow-icon" alt="">
+          </a>
+        </article>
+        <article class="project-card reveal" style="--i:1">
+          <div class="project-media"><img src="./assets/images/guros-logo.jpg" class="project-image" alt="Guros logo" loading="lazy"></div>
+          <div class="project-card-text-container">
+            <span class="role-chip">Full-Stack Engineer</span>
+            <h3 class="subheader-text project-title">Guros</h3>
+            <p class="body-text project-card-text">Car-insurance platform partnered with General de Seguros, Mapfre and other insurers. Raised Stripe success from ~35% to 96%.</p>
+          </div>
+          <a class="button" href="./works/guros.html">
+            <span class="button-text">Read more</span>
+            <img src="./assets/icons/arrow-right.svg" class="right-arrow-icon" alt="">
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills-section">
+      <div class="section-header reveal">
+        <p class="eyebrow">Toolbox</p>
+        <h2 class="section-title">Skills</h2>
+      </div>
       <div class="skills-grid">
-        <div class="skill-card">
-          <img src="https://img.icons8.com/color/96/000000/typescript.png" alt="TypeScript">
+        <div class="skill-card reveal" style="--i:0">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/typescript/typescript-original.svg" alt="" loading="lazy">
           <p>TypeScript</p>
         </div>
-        <div class="skill-card">
-          <img src="https://img.icons8.com/color/96/000000/react-native.png" alt="React">
+        <div class="skill-card reveal" style="--i:1">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg" alt="" loading="lazy">
           <p>React</p>
         </div>
-        <div class="skill-card">
-          <img src="https://img.icons8.com/color/96/000000/nextjs.png" alt="Next.js">
+        <div class="skill-card reveal" style="--i:2">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/nextjs/nextjs-original.svg" alt="" loading="lazy">
           <p>Next.js</p>
         </div>
-        <div class="skill-card">
-          <img src="https://img.icons8.com/color/96/000000/nodejs.png" alt="Node.js">
+        <div class="skill-card reveal" style="--i:3">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/nodejs/nodejs-original.svg" alt="" loading="lazy">
           <p>Node.js</p>
         </div>
-        <div class="skill-card">
-          <img src="https://img.icons8.com/color/96/000000/nestjs.png" alt="NestJS">
+        <div class="skill-card reveal" style="--i:4">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/nestjs/nestjs-original.svg" alt="" loading="lazy">
           <p>NestJS</p>
         </div>
-        <div class="skill-card">
-          <img src="https://img.icons8.com/color/96/000000/flutter.png" alt="Flutter">
+        <div class="skill-card reveal" style="--i:5">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/flutter/flutter-original.svg" alt="" loading="lazy">
           <p>Flutter</p>
         </div>
-        <div class="skill-card">
-          <img src="https://img.icons8.com/color/96/000000/dart.png" alt="Dart">
+        <div class="skill-card reveal" style="--i:0">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/dart/dart-original.svg" alt="" loading="lazy">
           <p>Dart</p>
         </div>
-        <div class="skill-card">
-          <img src="https://img.icons8.com/color/96/000000/golang.png" alt="Go">
+        <div class="skill-card reveal" style="--i:1">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/go/go-original-wordmark.svg" alt="" loading="lazy">
           <p>Go</p>
         </div>
-        <div class="skill-card">
-          <img src="https://img.icons8.com/color/96/000000/python.png" alt="Python">
+        <div class="skill-card reveal" style="--i:2">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" alt="" loading="lazy">
           <p>Python</p>
         </div>
-        <div class="skill-card">
-          <img src="https://img.icons8.com/color/96/000000/postgreesql.png" alt="PostgreSQL">
+        <div class="skill-card reveal" style="--i:3">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postgresql/postgresql-original.svg" alt="" loading="lazy">
           <p>PostgreSQL</p>
         </div>
-        <div class="skill-card">
-          <img src="https://img.icons8.com/color/96/000000/supabase.png" alt="Supabase">
+        <div class="skill-card reveal" style="--i:4">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/supabase/supabase-original.svg" alt="" loading="lazy">
           <p>Supabase</p>
         </div>
-        <div class="skill-card">
-          <img src="https://img.icons8.com/color/96/000000/graphql.png" alt="GraphQL">
+        <div class="skill-card reveal" style="--i:5">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/graphql/graphql-plain.svg" alt="" loading="lazy">
           <p>GraphQL</p>
         </div>
-        <div class="skill-card">
-          <img src="https://img.icons8.com/color/96/000000/vue-js.png" alt="Vue.js">
+        <div class="skill-card reveal" style="--i:0">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/vuejs/vuejs-original.svg" alt="" loading="lazy">
           <p>Vue.js</p>
         </div>
-        <div class="skill-card">
-          <img src="https://img.icons8.com/color/96/000000/stripe.png" alt="Stripe">
+        <div class="skill-card reveal" style="--i:1">
+          <img src="https://img.icons8.com/color/96/000000/stripe.png" alt="" loading="lazy">
           <p>Stripe</p>
         </div>
-        <div class="skill-card">
-          <img src="https://img.icons8.com/color/96/000000/amazon-web-services.png" alt="AWS">
+        <div class="skill-card reveal" style="--i:2">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="" loading="lazy">
           <p>AWS</p>
         </div>
-        <div class="skill-card">
-          <img src="https://img.icons8.com/color/96/000000/google-cloud.png" alt="Google Cloud">
+        <div class="skill-card reveal" style="--i:3">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/googlecloud/googlecloud-original.svg" alt="" loading="lazy">
           <p>Google Cloud</p>
         </div>
-        <div class="skill-card">
-          <img src="https://img.icons8.com/color/96/000000/docker.png" alt="Docker">
+        <div class="skill-card reveal" style="--i:4">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/docker/docker-original.svg" alt="" loading="lazy">
           <p>Docker</p>
         </div>
-        <div class="skill-card">
-          <img src="./assets/icons/cicd.svg" alt="CI/CD">
+        <div class="skill-card reveal" style="--i:5">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/jest/jest-plain.svg" alt="" loading="lazy">
+          <p>Jest</p>
+        </div>
+        <div class="skill-card reveal" style="--i:0">
+          <img src="./assets/icons/cicd.svg" alt="" loading="lazy">
           <p>CI/CD</p>
         </div>
-        <div class="skill-card">
-          <img src="https://cdn-icons-png.flaticon.com/512/10645/10645662.png" alt="Scrum / Shape Up">
+        <div class="skill-card reveal" style="--i:1">
+          <img src="https://cdn-icons-png.flaticon.com/512/10645/10645662.png" alt="" loading="lazy">
           <p>Scrum / Shape Up</p>
         </div>
       </div>
-    </div>
+    </section>
 
-    <div id="my-work-section">
-      <h2 class="subheader-text">Proyectos destacados</h2>
-      <div class="projects-container">
-        <div class="project-card">
-          <div class="project-image logo-tile" role="img" aria-label="Kigo">KIGO</div>
-          <div class="project-card-text-container">
-            <h3 class="subheader-text project-title">Kigo (Technical Lead)</h3>
-            <p class="body-text project-card-text">
-              Plataforma de eventos: apps en Flutter offline-first para control de acceso y validación de boletos, y
-              dashboards en React/Next.js.
-            </p>
-          </div>
-          <a class="button" href="./works/kigo.html">
-            <span class="button-text">Leer más</span>
-            <img src="./assets/icons/arrow-right.svg" class="right-arrow-icon" alt="Leer más">
-          </a>
-        </div>
-        <div class="project-card">
-          <div class="project-image logo-tile biiu" role="img" aria-label="Biiu">BIIU</div>
-          <div class="project-card-text-container">
-            <h3 class="subheader-text project-title">Biiu (Frontend Tech Lead)</h3>
-            <p class="body-text project-card-text">
-              Arquitectura frontend con React, Next.js y GraphQL, librería de componentes compartida y checkout con
-              Stripe Elements.
-            </p>
-          </div>
-          <a class="button" href="./works/biiu.html">
-            <span class="button-text">Leer más</span>
-            <img src="./assets/icons/arrow-right.svg" class="right-arrow-icon" alt="Leer más">
-          </a>
-        </div>
-        <div class="project-card">
-          <img src="./assets/images/prixz.webp" class="project-image" alt="Logo de Prixz">
-          <div class="project-card-text-container">
-            <h3 class="subheader-text project-title">Prixz (Team Lead)</h3>
-            <p class="body-text project-card-text">
-              Farmacia digital mexicana que ofrece medicamentos, entregas a domicilio y otros servicios de salud.
-            </p>
-          </div>
-          <a class="button" href="./works/prixz.html">
-            <span class="button-text">Leer más</span>
-            <img src="./assets/icons/arrow-right.svg" class="right-arrow-icon" alt="Leer más">
-          </a>
-        </div>
-        <div class="project-card">
-          <img src="./assets/images/easyports-logo.jpg"
-            class="project-image" alt="Logo de Easyports">
-          <div class="project-card-text-container">
-            <h3 class="subheader-text project-title">Easyports (Full Stack)</h3>
-            <p class="body-text project-card-text">
-              CRM construido desde cero para la industria del transporte marítimo, con React, NestJS y PostgreSQL.
-            </p>
-          </div>
-          <a class="button" href="./works/easyports.html">
-            <span class="button-text">Leer más</span>
-            <img src="./assets/icons/arrow-right.svg" class="right-arrow-icon" alt="Leer más">
-          </a>
-        </div>
-        <div class="project-card">
-          <img 
-          src="./assets/images/guros-logo.jpg"
-          class="project-image" 
-          alt="Logo de Guros"
-        >
-        <div class="project-card-text-container">
-          <h3 class="subheader-text project-title">Guros (Full Stack)</h3>
-          <p class="body-text project-card-text">
-            Plataforma de seguros de automóviles asociada con General de Seguros, Mapfre y otras aseguradoras.
+    <!-- Side project, education, languages, contact -->
+    <section id="extra-section">
+      <div class="section-header reveal">
+        <p class="eyebrow">More about me</p>
+        <h2 class="section-title">Beyond work</h2>
+      </div>
+      <div class="info-grid">
+        <div class="info-card wide reveal">
+          <span class="role-chip">Side project · 2026</span>
+          <h3 class="subheader-text">AI tax assistant for Mexico</h3>
+          <p class="body-text">
+            A TypeScript tool that downloads invoices (CFDI) from SAT web services with e.firma-signed requests and runs
+            them through a tested, deterministic tax-rules engine. LLMs are used only to extract data from PDFs; every
+            amount is computed by code.
           </p>
+          <div class="tech-tags"><span>Node.js 24</span><span>TypeScript</span><span>pnpm</span><span>Turborepo</span></div>
         </div>
-          <a class="button" href="./works/guros.html">
-            <span class="button-text">Leer más</span>
-            <img src="./assets/icons/arrow-right.svg" class="right-arrow-icon" alt="Leer más">
-          </a>
+        <div class="info-card reveal" style="--i:1">
+          <span class="role-chip">Education</span>
+          <h3 class="subheader-text">B.S. in Computer Science</h3>
+          <p class="body-text">Benemérita Universidad Autónoma de Puebla (BUAP) · 2019</p>
+        </div>
+        <div class="info-card reveal" style="--i:2">
+          <span class="role-chip">Languages</span>
+          <h3 class="subheader-text">Spanish &amp; English</h3>
+          <p class="body-text">Spanish (native) · English (advanced, B2)</p>
+        </div>
+        <div id="contact" class="info-card wide contact-card reveal">
+          <p class="eyebrow">Contact</p>
+          <h2 class="section-title">Let's build something together</h2>
+          <div class="contact-links">
+            <a class="button light" href="mailto:mitre_ismm@outlook.com">
+              <span class="button-text">mitre_ismm@outlook.com</span>
+            </a>
+            <a class="button light" href="https://www.linkedin.com/in/irvin-santiago-mitre" target="_blank" rel="noopener">
+              <span class="button-text">LinkedIn</span>
+            </a>
+          </div>
         </div>
       </div>
-    </div>
+    </section>
+  </main>
 
-    <div id="experience-section">
-      <h2 class="subheader-text">Experiencia</h2>
-      <ul class="timeline">
-        <li class="timeline-item">
-          <h3 class="body-text"><strong>Kigo</strong> · Technical Lead / Senior Full-Stack Engineer</h3>
-          <p class="body-text role-meta">Sep 2025 – Sep 2026</p>
-          <p class="body-text">Lideré a cinco ingenieros; apps en Flutter offline-first, Supabase, migración de PHP a Go.</p>
-        </li>
-        <li class="timeline-item">
-          <h3 class="body-text"><strong>Biiu</strong> · Frontend Tech Lead (promovido desde Full-Stack Engineer)</h3>
-          <p class="body-text role-meta">Oct 2024 – Ago 2025</p>
-          <p class="body-text">Arquitectura frontend, librería de componentes, Stripe Elements y AWS Cognito.</p>
-        </li>
-        <li class="timeline-item">
-          <h3 class="body-text"><strong>Prixz</strong> · Team Lead (promovido desde Backend Developer)</h3>
-          <p class="body-text role-meta">Dic 2023 – Oct 2024</p>
-          <p class="body-text">Tres productos (monolito Node.js, microservicio y app Flutter) y tres pasarelas de pago.</p>
-        </li>
-        <li class="timeline-item">
-          <h3 class="body-text"><strong>Easyports</strong> · Full-Stack Engineer</h3>
-          <p class="body-text role-meta">Jul 2021 – Dic 2023</p>
-          <p class="body-text">CRM desde cero para transporte marítimo con React, NestJS y PostgreSQL.</p>
-        </li>
-        <li class="timeline-item">
-          <h3 class="body-text"><strong>Guros</strong> · Full-Stack Engineer</h3>
-          <p class="body-text role-meta">Abr 2020 – Jul 2021</p>
-          <p class="body-text">Subí el éxito de transacciones con Stripe de ~35% a 96%.</p>
-        </li>
-        <li class="timeline-item">
-          <h3 class="body-text"><strong>Hexbird</strong> · Full-Stack Developer</h3>
-          <p class="body-text role-meta">Dic 2018 – Abr 2020</p>
-          <p class="body-text">Software a la medida para pequeños negocios: un CRM en React, una app de estacionamiento en
-            Ionic, tiendas en línea y una landing de gobierno; optimización de PHP y MySQL.</p>
-        </li>
-      </ul>
-    </div>
-
-    <div id="extra-section">
-      <h2 class="subheader-text">Proyecto personal</h2>
-      <p class="body-text"><strong>Asistente fiscal con IA para México</strong> · 2026</p>
-      <p class="body-text">
-        Herramienta en TypeScript que descarga facturas (CFDI) de los web services del SAT con solicitudes firmadas con
-        e.firma y las procesa con un motor de reglas fiscales determinista y probado. Usa LLMs solo para extraer datos de
-        PDFs; cada monto se calcula con código. Node.js 24, pnpm, Turborepo.
-      </p>
-
-      <h2 class="subheader-text">Educación</h2>
-      <p class="body-text">Licenciatura en Ciencias de la Computación — Benemérita Universidad Autónoma de Puebla (BUAP) · 2019</p>
-
-      <h2 class="subheader-text">Idiomas</h2>
-      <p class="body-text">Español (nativo) · Inglés (avanzado, B2)</p>
-
-      <h2 class="subheader-text">Contacto</h2>
-      <div class="contact-links">
-        <a class="button" href="mailto:mitre_ismm@outlook.com">
-          <span class="button-text">mitre_ismm@outlook.com</span>
-        </a>
-        <a class="button" href="https://www.linkedin.com/in/irvin-santiago-mitre" target="_blank" rel="noopener">
-          <span class="button-text">LinkedIn</span>
-        </a>
-      </div>
-    </div>
-  </div>
+  <footer id="footer">© <span id="year">2026</span> Irvin Mitre</footer>
 </body>
 
 </html>

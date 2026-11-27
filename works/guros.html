@@ -1,80 +1,75 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 
 <head>
-    <meta charset="utf-8">
-    <link rel="icon"
-        href="../assets/images/guros-logo.jpg" />
-    <title>Guros · Irvin Mitre</title>
-    <meta name="description" content="Proyecto Guros: plataforma de seguros de automóviles. Trabajo de Irvin Mitre como Full Stack.">
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <link rel="stylesheet" href="../css/layout.css">
-    <link rel="stylesheet" href="../css/typography.css">
-    <link rel="stylesheet" href="../css/utilities.css">
-    <script defer src="../js/script.js"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Guros · Irvin Mitre</title>
+  <meta name="description" content="Guros project: car-insurance platform. Irvin Mitre as Full-Stack Engineer.">
+  <link rel="icon" href="../assets/images/guros-logo.jpg" />
+  <script>document.documentElement.classList.add('js');</script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/layout.css">
+  <link rel="stylesheet" href="../css/typography.css">
+  <link rel="stylesheet" href="../css/utilities.css">
+
+  <script defer src="../js/script.js"></script>
 </head>
 
 <body>
-    <nav class="navbar">
-        <a class="nav-title-link" href="../index.html">Regresar</a>
-        <a class="button" href="mailto:mitre_ismm@outlook.com">
-            <span class="button-text">Contáctame</span>
-        </a>
-    </nav>
+  <nav class="navbar">
+    <a class="nav-title-link" href="../index.html#my-work-section">← Back</a>
+    <a class="button" href="mailto:mitre_ismm@outlook.com">
+      <span class="button-text">Contact me</span>
+    </a>
+  </nav>
 
-    <main id="main-content">
+  <main id="main-content">
+    <section id="project-details">
+      <header class="page-hero">
+        <p class="eyebrow hero-in" style="--i:0">Apr 2020 – Jul 2021</p>
+        <h1 class="main-title hero-in" style="--i:1"><span class="gradient-text">Guros</span></h1>
+        <p class="lead hero-in" style="--i:2">Full-Stack Engineer · Mexico City</p>
+      </header>
+      <section class="image-slider reveal" aria-label="Guros screenshots">
+        <div class="slider-wrapper">
+          <div class="slide"><img src="../assets/images/guros1.png" alt="Guros screenshot 1"></div>
+          <div class="slide"><img src="../assets/images/guros2.png" alt="Guros screenshot 2"></div>
+          <div class="slide"><img src="../assets/images/guros3.png" alt="Guros screenshot 3"></div>
+        </div>
+        <button class="slider-btn prev" aria-label="Previous slide">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" /></svg>
+        </button>
+        <button class="slider-btn next" aria-label="Next slide">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" /></svg>
+        </button>
+      </section>
 
-        <section id="project-details">
-            <h1 class="main-title">Guros</h1>
-            <p class="body-text role-meta">Full-Stack Engineer · Abr 2020 – Jul 2021 · Ciudad de México</p>
-            <section class="image-slider">
-                <div class="slider-wrapper">
-                    <div class="slide">
-                        <img src="../assets/images/guros1.png" alt="Proyecto Guros 1">
-                    </div>
-                    <div class="slide">
-                        <img src="../assets/images/guros2.png" alt="Proyecto Guros 2">
-                    </div>
-                    <div class="slide">
-                        <img src="../assets/images/guros3.png" alt="Proyecto Guros 3">
-                    </div>
-                </div>
-                <button class="slider-btn prev" aria-label="Diapositiva anterior">
-                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" />
-                    </svg>
-                </button>
-                <button class="slider-btn next" aria-label="Diapositiva siguiente">
-                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
-                    </svg>
-                </button>
-            </section>
+      <div class="project-details-content reveal">
+        <h2 class="subheader-text">Overview</h2>
+        <p class="body-text">Guros is a car-insurance platform partnered with General de Seguros, Mapfre and other insurers. I worked full-stack on the payment flow, monitoring and the frontend.</p>
 
-            <div class="project-details-content">
-                <h2 class="subheader-text">Detalles</h2>
+        <h2 class="subheader-text">What I did</h2>
+        <ul>
+          <li class="body-text reveal" style="--i:0">My biggest win: improved the Stripe payment flow and raised transaction success from ~35% to 96%.</li>
+          <li class="body-text reveal" style="--i:1">Built a card BIN validation service in Flask using hexagonal architecture.</li>
+          <li class="body-text reveal" style="--i:2">Created an API to analyze payment-system data, giving more detail on card payments.</li>
+          <li class="body-text reveal" style="--i:3">Added monitoring and analytics with AWS CloudWatch, Sentry, LogRocket and Google Analytics.</li>
+          <li class="body-text reveal" style="--i:0">Automated builds and deployments with GitLab CI/CD and Docker.</li>
+          <li class="body-text reveal" style="--i:1">Built React and TypeScript components documented in Storybook.</li>
+          <li class="body-text reveal" style="--i:2">Maintained Laravel projects and designed backend integration and unit tests.</li>
+        </ul>
 
-                <p class="body-text">
-                    En Guros, una plataforma de seguros de auto asociada con General de Seguros, Mapfre y otras
-                    aseguradoras, trabajé como full-stack en el flujo de pagos, el monitoreo y el frontend.
-                </p>
-                <ul class="body-text">
-                    <li>Mi mayor logro: mejoré el flujo de pagos con Stripe y subí la tasa de éxito de las transacciones
-                        de ~35% a 96%.</li>
-                    <li>Construí un servicio de validación de BIN de tarjetas en Flask con arquitectura hexagonal.</li>
-                    <li>Creé una API para analizar datos de los sistemas de pago, con más detalle sobre los pagos con
-                        tarjeta.</li>
-                    <li>Agregué monitoreo y analítica con AWS CloudWatch, Sentry, LogRocket y Google Analytics.</li>
-                    <li>Automaticé builds y despliegues con GitLab CI/CD y Docker.</li>
-                    <li>Construí componentes en React y TypeScript documentados con Storybook.</li>
-                    <li>Mantuve proyectos en Laravel y diseñé pruebas de integración y unitarias para el back-end.</li>
-                </ul>
+        <h2 class="subheader-text">Stack</h2>
+        <div class="tech-tags"><span>React</span><span>TypeScript</span><span>Storybook</span><span>Flask</span><span>Laravel</span><span>Stripe</span><span>AWS CloudWatch</span><span>Sentry</span><span>LogRocket</span><span>Docker</span><span>GitLab CI/CD</span></div>
+      </div>
+    </section>
+  </main>
 
-                <p class="body-text"><strong>Stack:</strong> React, TypeScript, Storybook, Flask, Laravel, Stripe, AWS,
-                    Docker, GitLab CI/CD</p>
-            </div>
-        </section>
-    </main>
+  <footer id="footer">© <span id="year">2026</span> Irvin Mitre</footer>
 </body>
 
 </html>

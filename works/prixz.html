@@ -1,81 +1,79 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 
 <head>
   <meta charset="utf-8">
-  <link rel="icon" href="../assets/images/prixz.webp" />
-  <title>Prixz · Irvin Mitre</title>
-  <meta name="description" content="Proyecto Prixz: farmacia digital mexicana. Trabajo de Irvin Mitre como Tech Lead / Back-End.">
   <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Prixz · Irvin Mitre</title>
+  <meta name="description" content="Prixz project: Mexican online pharmacy. Irvin Mitre as Team Lead.">
+  <link rel="icon" href="../assets/images/prixz.webp" />
+  <script>document.documentElement.classList.add('js');</script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../css/layout.css">
   <link rel="stylesheet" href="../css/typography.css">
   <link rel="stylesheet" href="../css/utilities.css">
+
   <script defer src="../js/script.js"></script>
 </head>
 
 <body>
   <nav class="navbar">
-    <a class="nav-title-link" href="../index.html">Regresar</a>
+    <a class="nav-title-link" href="../index.html#my-work-section">← Back</a>
     <a class="button" href="mailto:mitre_ismm@outlook.com">
-      <span class="button-text">Contáctame</span>
+      <span class="button-text">Contact me</span>
     </a>
   </nav>
 
   <main id="main-content">
     <section id="project-details">
-      <h1 class="main-title">Prixz</h1>
-      <p class="body-text role-meta">Team Lead (promovido desde Backend Developer) · Dic 2023 – Oct 2024 · Ciudad de México</p>
-      <section class="image-slider">
+      <header class="page-hero">
+        <p class="eyebrow hero-in" style="--i:0">Dec 2023 – Oct 2024</p>
+        <h1 class="main-title hero-in" style="--i:1"><span class="gradient-text">Prixz</span></h1>
+        <p class="lead hero-in" style="--i:2">Team Lead (promoted from Backend Developer) · Mexico City</p>
+      </header>
+      <section class="image-slider reveal" aria-label="Prixz screenshots">
         <div class="slider-wrapper">
-          <div class="slide">
-            <img src="../assets/images/prixz1.jpg" alt="Proyecto Prixz 1">
-          </div>
-          <div class="slide">
-            <img src="../assets/images/prixz2.jpg" alt="Proyecto Prixz 2">
-          </div>
-          <div class="slide">
-            <img src="../assets/images/prixz3.jpg" alt="Proyecto Prixz 3">
-          </div>
-          <div class="slide">
-            <img src="../assets/images/prixz4.jpg" alt="Proyecto Prixz 4">
-          </div>
+          <div class="slide"><img src="../assets/images/prixz1.jpg" alt="Prixz screenshot 1"></div>
+          <div class="slide"><img src="../assets/images/prixz2.jpg" alt="Prixz screenshot 2"></div>
+          <div class="slide"><img src="../assets/images/prixz3.jpg" alt="Prixz screenshot 3"></div>
+          <div class="slide"><img src="../assets/images/prixz4.jpg" alt="Prixz screenshot 4"></div>
         </div>
-        <button class="slider-btn prev" aria-label="Diapositiva anterior">
-          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" />
-          </svg>
+        <button class="slider-btn prev" aria-label="Previous slide">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" /></svg>
         </button>
-        <button class="slider-btn next" aria-label="Diapositiva siguiente">
-          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
-          </svg>
+        <button class="slider-btn next" aria-label="Next slide">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" /></svg>
         </button>
       </section>
 
-      <div class="project-details-content">
-        <h2 class="subheader-text">Detalles</h2>
+      <div class="project-details-content reveal">
+        <h2 class="subheader-text">Overview</h2>
+        <p class="body-text">Prixz is a Mexican online pharmacy offering medicines, home delivery and other health services. As Team Lead I oversaw three products: a Node.js monolith, a Node.js microservice and a Flutter mobile app.</p>
 
-        <p class="body-text">
-          En mi rol como líder de equipo, fui una parte integral del equipo, trabajando en tres
-          proyectos principales: una aplicación monolítica, un microservicio y una aplicación móvil desarrollada con
-          Flutter. Los proyectos monolítico y de microservicio fueron desarrollados utilizando Node.js.
-        </p>
-        <ul class="body-text">
-          <li>Lideré el desarrollo y los releases a producción de la app móvil en Flutter.</li>
-          <li>Configuré la infraestructura en GCP, jobs programados y CI/CD para los releases a producción.</li>
-          <li>Implementación de cron jobs en Google Cloud para mandar correos y WhatsApp.</li>
-          <li>Configuración de API de WhatsApp y mensajes permitidos para enviar desde el sistema.</li>
-          <li>Configuración de un sistema de pagos con 3 pasarelas de pagos (Stripe, Conekta, Mercado Pago).</li>
-          <li>Inicio de sesión configurado con Google y Facebook.</li>
-          <li>Pantallas de carga en la aplicación, así como skeletons para suplir el tiempo de espera de las APIs externas.</li>
-          <li>Lideré un equipo de 4 personas (2 frontend, 2 backend), realizando revisiones de código y tareas.</li>
-          <li>Diseñé tareas en un tablero de Google similar a Jira y definí requerimientos con otros equipos.</li>
-          <li>Diseñé pruebas de integración y unitarias para el back-end, configurando las reglas y el ambiente de pruebas.</li>
+        <h2 class="subheader-text">What I did</h2>
+        <ul>
+          <li class="body-text reveal" style="--i:0">Led development and production releases of the Flutter mobile app.</li>
+          <li class="body-text reveal" style="--i:1">Configured GCP infrastructure, scheduled jobs and CI/CD for production releases.</li>
+          <li class="body-text reveal" style="--i:2">Built cron jobs on Google Cloud to send transactional email and WhatsApp messages.</li>
+          <li class="body-text reveal" style="--i:3">Set up the WhatsApp API and the approved message templates the system can send.</li>
+          <li class="body-text reveal" style="--i:0">Integrated three payment gateways for online payments: Stripe, Conekta and Mercado Pago.</li>
+          <li class="body-text reveal" style="--i:1">Configured sign-in with Google and Facebook.</li>
+          <li class="body-text reveal" style="--i:2">Added loading screens and skeletons in the app to cover waiting time on external APIs.</li>
+          <li class="body-text reveal" style="--i:3">Led a team of four (two frontend, two backend), handling code reviews and task planning.</li>
+          <li class="body-text reveal" style="--i:0">Planned work on a Jira-style board and defined requirements with other teams.</li>
+          <li class="body-text reveal" style="--i:1">Designed backend integration and unit tests, setting up the rules and the test environment.</li>
         </ul>
+
+        <h2 class="subheader-text">Stack</h2>
+        <div class="tech-tags"><span>Node.js</span><span>Flutter</span><span>Dart</span><span>GCP</span><span>Stripe</span><span>Conekta</span><span>Mercado Pago</span><span>WhatsApp API</span></div>
       </div>
     </section>
-
   </main>
+
+  <footer id="footer">© <span id="year">2026</span> Irvin Mitre</footer>
 </body>
 
 </html>
