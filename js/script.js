@@ -12,25 +12,6 @@ if (navbar) {
   window.addEventListener('scroll', onScroll, { passive: true });
 }
 
-// Count-up numbers in the hero stats
-const countUp = (el) => {
-  const target = Number(el.dataset.count);
-  const suffix = el.dataset.suffix || '';
-  if (reduceMotion || !target) return;
-  const duration = 1400;
-  const start = performance.now();
-  const tick = (now) => {
-    const progress = Math.min((now - start) / duration, 1);
-    const eased = 1 - Math.pow(1 - progress, 3);
-    el.textContent = Math.round(target * eased) + suffix;
-    if (progress < 1) requestAnimationFrame(tick);
-  };
-  requestAnimationFrame(tick);
-};
-document.querySelectorAll('[data-count]').forEach((el) => {
-  setTimeout(() => countUp(el), 700);
-});
-
 // Reveal elements as they scroll into view
 const revealTargets = document.querySelectorAll('.reveal, .timeline');
 if ('IntersectionObserver' in window && !reduceMotion) {

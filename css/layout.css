@@ -154,35 +154,6 @@ section,
   gap: 12px;
 }
 
-.stats {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 12px;
-}
-
-.stat {
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: 14px;
-  padding: 14px 16px;
-  box-shadow: var(--shadow-sm);
-}
-
-.stat strong {
-  display: block;
-  font-size: 24px;
-  line-height: 1.1;
-  background: var(--gradient);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
-}
-
-.stat span {
-  font-size: 13px;
-  color: var(--muted);
-}
-
 
 /* ============ Projects ============ */
 
@@ -287,7 +258,17 @@ section,
 }
 
 .project-image.logo-tile.kigo {
-  background: linear-gradient(135deg, #0f766e, #14b8a6);
+  background: linear-gradient(135deg, #ea580c, #fb923c);
+}
+
+/* Orange theme for the Kigo page */
+body.theme-orange {
+  --accent: #ea580c;
+  --accent-2: #f59e0b;
+}
+
+body.theme-orange::before {
+  background: radial-gradient(circle, rgba(234, 88, 12, 0.14), transparent 60%);
 }
 
 .project-image.logo-tile.biiu {
@@ -540,18 +521,6 @@ section,
     gap: 80px;
   }
 
-  .stats {
-    grid-template-columns: 1fr 1fr 1fr;
-    gap: 8px;
-  }
-
-  .stat {
-    padding: 10px;
-  }
-
-  .stat strong {
-    font-size: 20px;
-  }
 
   .projects-container {
     grid-template-columns: 1fr;

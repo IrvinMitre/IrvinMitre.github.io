@@ -310,13 +310,16 @@ a:focus-visible {
 
 .shot-gallery {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 24px;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  width: 100%;
+  max-width: 860px;
+  margin: 0 auto;
 }
 
 .shot {
   margin: 0;
-  border-radius: 22px;
+  border-radius: 18px;
   overflow: hidden;
   background: #0b3f63;
   box-shadow: var(--shadow-lg);
@@ -329,7 +332,7 @@ a:focus-visible {
 }
 
 .shot:hover {
-  transform: translateY(-8px) rotate(-1deg);
+  transform: translateY(-6px) rotate(-1deg);
   box-shadow: 0 30px 60px -18px rgba(15, 23, 42, 0.35);
 }
 
@@ -339,20 +342,95 @@ a:focus-visible {
   text-align: center;
 }
 
-@media (max-width: 700px) {
+@media (max-width: 600px) {
   .shot-gallery {
-    grid-template-columns: none;
-    grid-auto-flow: column;
-    grid-auto-columns: 72%;
-    overflow-x: auto;
-    scroll-snap-type: x mandatory;
-    padding: 8px 4px 20px;
-    margin: 0 -16px;
-    padding-left: 16px;
-    padding-right: 16px;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
   }
 
   .shot {
-    scroll-snap-align: center;
+    border-radius: 14px;
+  }
+}
+
+/* ============ Back arrow ============ */
+
+.back-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  border: 1.5px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.3s var(--ease), background 0.3s, color 0.3s, border-color 0.3s;
+}
+
+.back-btn svg {
+  width: 28px;
+  height: 28px;
+  transition: transform 0.3s var(--ease);
+}
+
+.back-btn:hover {
+  background: var(--text);
+  border-color: var(--text);
+  color: #fff;
+}
+
+.back-btn:hover svg {
+  transform: translateX(-4px);
+}
+
+.nav-actions {
+  display: flex;
+  gap: 10px;
+}
+
+/* ============ WhatsApp button ============ */
+
+.wa-icon {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+
+a.button.whatsapp {
+  border-color: #25d366;
+  color: #128c4a;
+}
+
+a.button.whatsapp:hover {
+  background: #25d366;
+  border-color: #25d366;
+  color: #fff;
+  box-shadow: 0 12px 28px -10px rgba(37, 211, 102, 0.7);
+}
+
+a.button.whatsapp.solid {
+  background: #25d366;
+  color: #fff;
+  border-color: #25d366;
+}
+
+a.button.whatsapp.solid:hover {
+  background: #1ebe5b;
+}
+
+@media (max-width: 600px) {
+  .nav-actions a.whatsapp .button-text {
+    display: none;
+  }
+
+  .nav-actions a.whatsapp {
+    padding: 10px 12px;
+  }
+
+  .back-btn {
+    width: 46px;
+    height: 46px;
   }
 }
