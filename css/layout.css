@@ -221,3 +221,78 @@ body {
 
 
 
+
+
+/* Logo tile used when a project has no logo image */
+
+.project-image.logo-tile {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #1f2937, #4b5563);
+  color: #fff;
+  font-size: 48px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.project-image.logo-tile.biiu {
+  background: linear-gradient(135deg, #1e3a8a, #3b82f6);
+}
+
+.role-meta {
+  margin: 0;
+  color: #555;
+}
+
+
+/* Experience timeline */
+
+#experience-section,
+#extra-section {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.timeline {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-left: 3px solid #141414;
+}
+
+.timeline-item {
+  position: relative;
+  padding: 0 0 24px 24px;
+}
+
+.timeline-item::before {
+  content: "";
+  position: absolute;
+  left: -9px;
+  top: 6px;
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  background: #fff;
+  border: 3px solid #141414;
+}
+
+.timeline-item h3,
+.timeline-item p {
+  margin: 0;
+}
+
+.timeline-item .role-meta {
+  margin: 2px 0 6px;
+}
+
+
+/* Footer contact */
+
+.contact-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
