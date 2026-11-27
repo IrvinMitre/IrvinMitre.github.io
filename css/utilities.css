@@ -305,3 +305,54 @@ a:focus-visible {
     transform: none;
   }
 }
+
+/* ============ Phone screenshot gallery ============ */
+
+.shot-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.shot {
+  margin: 0;
+  border-radius: 22px;
+  overflow: hidden;
+  background: #0b3f63;
+  box-shadow: var(--shadow-lg);
+  transition: transform 0.5s var(--ease), box-shadow 0.5s var(--ease);
+}
+
+.shot img {
+  width: 100%;
+  height: auto;
+}
+
+.shot:hover {
+  transform: translateY(-8px) rotate(-1deg);
+  box-shadow: 0 30px 60px -18px rgba(15, 23, 42, 0.35);
+}
+
+.gallery-note {
+  margin: -4px 0 0;
+  color: var(--muted);
+  text-align: center;
+}
+
+@media (max-width: 700px) {
+  .shot-gallery {
+    grid-template-columns: none;
+    grid-auto-flow: column;
+    grid-auto-columns: 72%;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    padding: 8px 4px 20px;
+    margin: 0 -16px;
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .shot {
+    scroll-snap-align: center;
+  }
+}
